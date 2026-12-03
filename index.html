@@ -337,40 +337,23 @@
     /* ─── Why cards ─── */
     /* ── MASKOTBAMSER ── */
     .plush-section { background: var(--card-bg); }
-    .plush-layout {
-      display: grid;
-      grid-template-columns: 1.1fr 1fr;
-      gap: 3.5rem;
-      align-items: center;
-    }
-    .plush-photo img {
-      width: 100%;
-      height: auto;
-      display: block;
-      border-radius: 24px;
+    .product-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 2.5rem; }
+    .product-card {
+      display: flex; flex-direction: column;
+      background: var(--white);
       border: 1px solid var(--card-border);
-      box-shadow: 0 18px 45px rgba(45,31,21,0.14);
+      border-radius: 24px;
+      overflow: hidden;
+      text-decoration: none;
+      transition: transform 0.25s, box-shadow 0.25s;
     }
-    .plush-text .section-title, .plush-text .section-subtitle { text-align: left; margin-left: 0; }
-    .plush-list { list-style: none; margin: 1.5rem 0 2rem; display: grid; gap: 0.9rem; }
-    .plush-list li {
-      position: relative;
-      padding-left: 2rem;
-      color: var(--brown-light);
-      line-height: 1.6;
-    }
-    .plush-list li::before {
-      content: "";
-      position: absolute;
-      left: 0; top: 0.45em;
-      width: 0.8rem; height: 0.8rem;
-      border-radius: 50%;
-      background: var(--orange);
-    }
-    .plush-list strong { color: var(--brown); }
-    @media (max-width: 860px) {
-      .plush-layout { grid-template-columns: 1fr; gap: 2rem; }
-    }
+    .product-card:hover { transform: translateY(-6px); box-shadow: 0 16px 40px rgba(232,152,48,0.16); }
+    .product-card img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+    .product-card-body { padding: 1.6rem 1.8rem 1.8rem; }
+    .product-card h3 { font-family: 'Fredoka One', cursive; font-size: 1.5rem; color: var(--brown); margin-bottom: 0.5rem; }
+    .product-card p { color: var(--brown-light); line-height: 1.6; margin-bottom: 1rem; }
+    .product-card-link { color: var(--orange); font-weight: 800; }
+    @media (max-width: 700px) { .product-cards { grid-template-columns: 1fr; } }
 
     .why-section { background: var(--cream-dark); }
 
@@ -737,8 +720,9 @@
       <span></span><span></span><span></span>
     </button>
     <ul id="navMenu">
-      <li><a href="https://maskotspesialisten.no/slik-fungerer-det">Slik fungerer det</a></li>
-      <li><a href="#maskotbamser">Maskotbamser</a></li>
+      <li><a href="slik-fungerer-det/">Slik fungerer det</a></li>
+      <li><a href="maskotbamser/">Maskotbamser</a></li>
+      <li><a href="bamse-nokkelring/">Nøkkelringer</a></li>
       <li><a href="#hvorfor">Hvorfor oss</a></li>
       <li><a href="#kontakt" class="nav-cta">Kontakt oss</a></li>
     </ul>
@@ -813,21 +797,26 @@
 
   <section id="maskotbamser" class="plush-section">
     <div class="section-inner">
-      <div class="plush-layout">
-        <figure class="plush-photo">
+      <div class="section-tag">Bamser</div>
+      <h2 class="section-title">Maskoten deres som bamse</h2>
+      <p class="section-subtitle">Vi lager også bamser og kosedyr med egen logo og eget design, fra 250 stk.</p>
+      <div class="product-cards">
+        <a class="product-card" href="maskotbamser/">
           <img src="maskotbamser.jpg" alt="Fire maskotbamser på et bord: tiger, blå hest, bjørn med rød hettegenser og elg med skjerf" width="1200" height="900" loading="lazy">
-        </figure>
-        <div class="plush-text">
-          <div class="section-tag">Maskotbamser</div>
-          <h2 class="section-title">Maskoten deres som bamse</h2>
-          <p class="section-subtitle">Vi lager bamser og kosedyr med egen logo og eget design, utviklet fra maskoten eller profilen deres.</p>
-          <ul class="plush-list">
-            <li><strong>Skreddersydd design.</strong> Bamsen tegnes etter maskoten, logoen eller en idé dere har.</li>
-            <li><strong>Egen profil.</strong> Farger, klær og logo tilpasses laget eller bedriften.</li>
-            <li><strong>Til supportere, ansatte og kunder.</strong> Bruk dem som gave, premie eller salgsvare.</li>
-          </ul>
-          <a href="#kontakt" class="btn-primary">Få tilbud på maskotbamser</a>
-        </div>
+          <div class="product-card-body">
+            <h3>Maskotbamser</h3>
+            <p>Skreddersydde bamser og kosedyr, utviklet fra maskoten eller profilen deres.</p>
+            <span class="product-card-link">Se maskotbamser →</span>
+          </div>
+        </a>
+        <a class="product-card" href="bamse-nokkelring/">
+          <img src="bamse-nokkelring/bamser-nokkelring.jpg" alt="Seks små bamser på nøkkelring: rev, bjørn, reinsdyr, hund, pingvin og krokodille" width="1100" height="1100" loading="lazy">
+          <div class="product-card-body">
+            <h3>Bamser på nøkkelring</h3>
+            <p>Maskoten i lommeformat, til nøkler, sekker og pennal.</p>
+            <span class="product-card-link">Se nøkkelringer →</span>
+          </div>
+        </a>
       </div>
     </div>
   </section>
