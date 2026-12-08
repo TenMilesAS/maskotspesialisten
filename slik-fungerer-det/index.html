@@ -777,6 +777,33 @@
       padding: 0; margin: -1px; overflow: hidden;
       clip: rect(0,0,0,0); white-space: nowrap; border: 0;
     }
+    /* Meny: seks punkter får ikke plass på én linje under ca. 1120 px */
+    @media (min-width: 701px) and (max-width: 1120px) {
+      .hamburger { display: block; }
+      nav ul {
+        display: none;
+        position: fixed;
+        top: 0; left: 0; right: 0; bottom: auto;
+        height: 100vh; height: 100dvh;
+        background: rgba(245,229,220,0.97);
+        backdrop-filter: blur(12px);
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 2rem;
+        z-index: 99;
+      }
+      nav ul.open { display: flex; }
+      nav ul a { font-size: 1.3rem; color: var(--brown); }
+    }
+    /* Åpen meny skal fylle hele skjermen. Menylinjen har backdrop-filter, så bottom: 0 ga bare 70 px høyde. */
+    @media (max-width: 700px) {
+      nav ul { bottom: auto; height: 100vh; height: 100dvh; }
+    }
+    @media (min-width: 1121px) and (max-width: 1240px) {
+      nav ul { gap: 1.2rem; }
+      nav ul a { white-space: nowrap; }
+    }
   </style>
 </head>
 <body>
@@ -791,6 +818,7 @@
       <span></span><span></span><span></span>
     </button>
     <ul id="navMenu">
+      <li><a href="../maskotdrakter/">Maskotdrakter</a></li>
       <li><a href="../slik-fungerer-det/">Slik fungerer det</a></li>
       <li><a href="../maskotbamser/">Maskotbamser</a></li>
       <li><a href="../bamse-nokkelring/">Nøkkelringer</a></li>
@@ -910,7 +938,7 @@
           </button>
           <div class="faq-answer">
             <div class="faq-answer-inner">
-              Produksjonstiden er vanligvis mellom 30 og 60 dager, avhengig av kompleksiteten i designet. Vi holder deg oppdatert hele veien, slik at du alltid vet hvor langt vi har kommet.
+              Leveringstiden er vanligvis mellom 25 og 60 dager, avhengig av kompleksiteten i designet. Vi holder deg oppdatert hele veien, slik at du alltid vet hvor langt vi har kommet.
             </div>
           </div>
         </div>
@@ -922,7 +950,7 @@
           </button>
           <div class="faq-answer">
             <div class="faq-answer-inner">
-              Prisen avhenger av designets kompleksitet, materialer og størrelse. Ta kontakt med oss for et uforpliktende tilbud - vi tilpasser alltid løsningen til ditt budsjett.
+              En skreddersydd maskotdrakt koster vanligvis mellom 37 000 og 55 000 kr eks. mva. Prisen avhenger av designets kompleksitet, materialer og størrelse. Ta kontakt med oss for et uforpliktende tilbud - vi tilpasser alltid løsningen til ditt budsjett.
             </div>
           </div>
         </div>
