@@ -706,7 +706,66 @@
     form button.loading .spinner { display: inline-block; }
     form button.loading { opacity: 0.8; pointer-events: none; }
     @keyframes spin { to { transform: rotate(360deg); } }
+    /* Meny: seks punkter får ikke plass på én linje under ca. 1120 px */
+    @media (min-width: 701px) and (max-width: 1120px) {
+      .hamburger { display: block; }
+      nav ul {
+        display: none;
+        position: fixed;
+        top: 0; left: 0; right: 0; bottom: auto;
+        height: 100vh; height: 100dvh;
+        background: rgba(245,229,220,0.97);
+        backdrop-filter: blur(12px);
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 2rem;
+        z-index: 99;
+      }
+      nav ul.open { display: flex; }
+      nav ul a { font-size: 1.3rem; color: var(--brown); }
+    }
+    /* Åpen meny skal fylle hele skjermen. Menylinjen har backdrop-filter, så bottom: 0 ga bare 70 px høyde. */
+    @media (max-width: 700px) {
+      nav ul { bottom: auto; height: 100vh; height: 100dvh; }
+    }
+    @media (min-width: 1121px) and (max-width: 1240px) {
+      nav ul { gap: 1.2rem; }
+      nav ul a { white-space: nowrap; }
+    }
+    .facts-section { background: var(--cream-dark); padding: 4.5rem 2rem; margin-top: 4rem; }
+    .facts-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; max-width: 1100px; margin: 0 auto; }
+    .fact-card { background: var(--white); border: 1px solid var(--card-border); border-radius: 20px; padding: 1.6rem 1.4rem; }
+    .fact-value { font-family: 'Fredoka One', cursive; font-size: 1.6rem; color: var(--orange); line-height: 1.2; margin-bottom: 0.4rem; }
+    .fact-label { color: var(--brown-light); font-size: 0.95rem; line-height: 1.5; }
+    .facts-more { max-width: 1100px; margin: 1.6rem auto 0; text-align: center; }
+    .related-link { display: inline-block; color: var(--orange); font-weight: 800; text-decoration: none; }
+    .related-link:hover { text-decoration: underline; }
+    @media (max-width: 860px) { .facts-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 480px) { .facts-grid { grid-template-columns: 1fr; } }
   </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://maskotspesialisten.no/#organisasjon",
+  "name": "Maskotspesialisten",
+  "url": "https://maskotspesialisten.no/",
+  "logo": "https://maskotspesialisten.no/logo-icon.png",
+  "email": "hei@maskotspesialisten.no",
+  "telephone": "+47 45 35 20 65",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nedre Storgate",
+    "addressLocality": "Drammen",
+    "addressCountry": "NO"
+  },
+  "sameAs": [
+    "https://www.instagram.com/maskotspesialisten/",
+    "https://www.linkedin.com/company/maskotspesialisten/"
+  ]
+}
+  </script>
 </head>
 <body>
 
@@ -720,6 +779,7 @@
       <span></span><span></span><span></span>
     </button>
     <ul id="navMenu">
+      <li><a href="maskotdrakter/">Maskotdrakter</a></li>
       <li><a href="slik-fungerer-det/">Slik fungerer det</a></li>
       <li><a href="maskotbamser/">Maskotbamser</a></li>
       <li><a href="bamse-nokkelring/">Nøkkelringer</a></li>
@@ -760,6 +820,15 @@
   </div>
 
   <div id="main"></div>
+  <section class="facts-section" id="maskotdrakter" aria-label="Nøkkelinformasjon om maskotdrakter">
+    <div class="facts-grid">
+      <div class="fact-card"><div class="fact-value">Fra 1 stk</div><div class="fact-label">Ingen minsteantall på maskotdrakter.</div></div>
+      <div class="fact-card"><div class="fact-value">37 000–55 000 kr</div><div class="fact-label">Vanlig pris for én maskotdrakt, eks. mva.</div></div>
+      <div class="fact-card"><div class="fact-value">25–60 dager</div><div class="fact-label">Leveringstid, avhengig av designet.</div></div>
+      <div class="fact-card"><div class="fact-value">Vifte og innerdrakt</div><div class="fact-label">Følger med alle maskotdrakter.</div></div>
+    </div>
+    <p class="facts-more"><a href="maskotdrakter/" class="related-link">Se alt om maskotdrakter: pris, leveringstid og hva som er inkludert →</a></p>
+  </section>
 
   <section id="hvordan">
     <div class="section-inner">

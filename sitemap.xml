@@ -4,7 +4,7 @@
 
   <url>
     <loc>https://maskotspesialisten.no/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -12,14 +12,21 @@
       <image:title>Maskotspesialisten – skreddersydde maskoter</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://maskotspesialisten.no/logo.png</image:loc>
+      <image:loc>https://maskotspesialisten.no/logo-icon.png</image:loc>
       <image:title>Maskotspesialisten logo</image:title>
     </image:image>
   </url>
 
   <url>
+    <loc>https://maskotspesialisten.no/maskotdrakter/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
     <loc>https://maskotspesialisten.no/slik-fungerer-det/</loc>
-    <lastmod>2026-04-24</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
