@@ -7,7 +7,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="google-site-verification" content="e23h1ffJEdD_cIWDnEmn9Xj2Kbt7IMOniJ-S_vF21iI">
   <title>Maskotspesialisten – Skreddersydde maskoter av høy kvalitet i Norge</title>
-  <meta name="description" content="Norges fremste leverandør av skreddersydde maskoter av høy kvalitet. Til idrettslag, bedrifter, arrangementer og merkevarer som vil skille seg ut.">
+  <meta name="description" content="Skreddersydde maskotdrakter, maskotbamser og bamser på nøkkelring, utviklet etter figuren, logoen eller ideen deres. Til idrettslag, bedrifter og arrangementer.">
   <meta property="og:title" content="Maskotspesialisten – Skreddersydde maskoter av høy kvalitet">
   <meta property="og:description" content="Vi skaper unike, skreddersydde maskoter for idrettslag, bedrifter og arrangementer i Norge.">
   <meta property="og:type" content="website">
@@ -16,6 +16,9 @@
   <meta property="og:locale" content="nb_NO">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://maskotspesialisten.no">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -706,6 +709,29 @@
     form button.loading .spinner { display: inline-block; }
     form button.loading { opacity: 0.8; pointer-events: none; }
     @keyframes spin { to { transform: rotate(360deg); } }
+    /* Innholdspakke desember 2026 */
+    .facts-title { font-family: 'Fredoka One', cursive; font-size: clamp(1.5rem, 3vw, 2rem); color: var(--brown); max-width: 1100px; margin: 0 auto 1.6rem; line-height: 1.2; }
+    .story-section { background: var(--cream); }
+    .story-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.6rem; margin-top: 2.5rem; }
+    .story-card { background: var(--white); border: 1px solid var(--card-border); border-radius: 20px; overflow: hidden; box-shadow: 0 10px 28px rgba(45,31,21,0.07); }
+    .story-card img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
+    .story-card-body { padding: 1.3rem 1.4rem 1.6rem; }
+    .story-card h3 { font-family: 'Fredoka One', cursive; font-size: 1.3rem; color: var(--brown); margin-bottom: 0.5rem; line-height: 1.2; }
+    .story-card p { color: var(--brown-light); line-height: 1.6; }
+    .story-more { margin-top: 2rem; }
+    .testimonial-section .section-subtitle { margin-bottom: 2.5rem; }
+    .contact-section .section-subtitle { margin-bottom: 1.6rem; }
+    @media (max-width: 700px) {
+      .testimonial-author { flex-wrap: wrap; }
+      .testimonial-author > div { min-width: 0; flex: 1 1 100%; }
+    }
+    @media (max-width: 860px) {
+      .story-grid { grid-template-columns: 1fr; gap: 1rem; }
+      .story-card { display: grid; grid-template-columns: 116px 1fr; align-items: stretch; }
+      .story-card img { height: 100%; aspect-ratio: auto; min-height: 145px; }
+      .story-card-body { padding: 1rem 1.1rem 1.1rem; }
+      .story-card h3 { font-size: 1.15rem; }
+    }
     /* Meny: seks punkter får ikke plass på én linje under ca. 1120 px */
     @media (min-width: 701px) and (max-width: 1120px) {
       .hamburger { display: block; }
@@ -793,10 +819,10 @@
     <div class="hero-inner">
       <div class="hero-text">
         <h1>Vi skaper <span class="highlight">maskoter</span><br>som engasjerer</h1>
-        <p>Norges fremste leverandør av skreddersydde maskoter av høy kvalitet. Til idrettslag, bedrifter, arrangementer og merkevarer som vil skille seg ut.</p>
+        <p>Har dere en figur, en logo eller en idé som fortjener å få liv? Vi utvikler maskoter etter deres uttrykk, som maskotdrakt, bamse eller nøkkelring. Til idrettslag, bedrifter og arrangementer som vil gi folk noen å heie på, hilse på og huske.</p>
         <div class="hero-buttons">
           <a href="#kontakt" class="btn-primary">Få din maskot</a>
-          <a href="https://maskotspesialisten.no/slik-fungerer-det/" class="btn-secondary">Slik fungerer det</a>
+          <a href="maskotdrakter/" class="btn-secondary">Se maskotdrakter</a>
         </div>
       </div>
       <div class="hero-logo">
@@ -820,7 +846,8 @@
   </div>
 
   <div id="main"></div>
-  <section class="facts-section" id="maskotdrakter" aria-label="Nøkkelinformasjon om maskotdrakter">
+  <section class="facts-section" id="maskotdrakter" aria-labelledby="fakta-tittel">
+    <h2 class="facts-title" id="fakta-tittel">Maskotdrakter i korte trekk</h2>
     <div class="facts-grid">
       <div class="fact-card"><div class="fact-value">Fra 1 stk</div><div class="fact-label">Ingen minsteantall på maskotdrakter.</div></div>
       <div class="fact-card"><div class="fact-value">37 000–55 000 kr</div><div class="fact-label">Vanlig pris for én maskotdrakt, eks. mva.</div></div>
@@ -830,45 +857,44 @@
     <p class="facts-more"><a href="maskotdrakter/" class="related-link">Se alt om maskotdrakter: pris, leveringstid og hva som er inkludert →</a></p>
   </section>
 
-  <section id="hvordan">
+  <section id="hvorfor" class="story-section">
+    <span id="hvordan"></span>
     <div class="section-inner">
-      <div class="section-tag">Prosessen</div>
-      <h2 class="section-title">Fra idé til ikonisk maskot</h2>
-      <p class="section-subtitle">Vi holder deg med i hele prosessen - fra første skisse til ferdig produkt du er stolt av å vise frem.</p>
-      <div class="steps">
-        <div class="step">
-          <div class="step-num">01</div>
-          <div class="step-icon" aria-hidden="true">💬</div>
-          <h3>Fortell oss om deg</h3>
-          <p>Du beskriver hvem dere er, hva maskoten skal representere og hvilken stemning dere ønsker å formidle.</p>
-        </div>
-        <div class="step">
-          <div class="step-num">02</div>
-          <div class="step-icon" aria-hidden="true">✏️</div>
-          <h3>Vi designer</h3>
-          <p>Våre designere lager et unikt konsept tilpasset din merkevare - med rom for justeringer underveis.</p>
-        </div>
-        <div class="step">
-          <div class="step-num">03</div>
-          <div class="step-icon" aria-hidden="true">🧵</div>
-          <h3>Vi produserer</h3>
-          <p>Maskoter produseres i høy kvalitet med materialer som tåler bruk - enten det er scenen, banen eller gata.</p>
-        </div>
-        <div class="step">
-          <div class="step-num">04</div>
-          <div class="step-icon" aria-hidden="true">🎉</div>
-          <h3>Levering og glede</h3>
-          <p>Maskoten leveres klar til bruk. Vi sørger for at du er 100% fornøyd før vi sender den av gårde.</p>
-        </div>
+      <div class="section-tag">Hvorfor oss</div>
+      <h2 class="section-title">Dere ser maskoten før den er ferdig</h2>
+      <p class="section-subtitle">Slik blir en maskotdrakt til, steg for steg.</p>
+      <div class="story-grid">
+        <article class="story-card">
+          <img src="prosess-3d-design.jpg" alt="3D-tegning av en maskotdrakt, sett forfra" width="640" height="800" loading="lazy">
+          <div class="story-card-body">
+            <h3>Først en tegning</h3>
+            <p>Vi tegner maskotdrakten i 3D forfra, fra siden og bakfra. Produksjonen starter ikke før dere har godkjent tegningen.</p>
+          </div>
+        </article>
+        <article class="story-card">
+          <img src="prosess-skumhode.jpg" alt="Maskothode i skum som prøves på en person" width="640" height="800" loading="lazy">
+          <div class="story-card-body">
+            <h3>Så tar den form</h3>
+            <p>Hodet bygges for hånd i skum. Dere får bilder underveis og kan gi innspill.</p>
+          </div>
+        </article>
+        <article class="story-card">
+          <img src="prosess-ferdig-drakt.jpg" alt="Ferdig maskotdrakt, sett forfra" width="640" height="800" loading="lazy">
+          <div class="story-card-body">
+            <h3>Til slutt står den der</h3>
+            <p>Den ferdige drakten kan dere sammenligne med tegningen dere godkjente.</p>
+          </div>
+        </article>
       </div>
+      <p class="story-more"><a href="slik-fungerer-det/" class="related-link">Se hele prosessen i bilder →</a></p>
     </div>
   </section>
 
   <section id="maskotbamser" class="plush-section">
     <div class="section-inner">
-      <div class="section-tag">Bamser</div>
-      <h2 class="section-title">Maskoten deres som bamse</h2>
-      <p class="section-subtitle">Vi lager også bamser og kosedyr med egen logo og eget design, fra 250 stk.</p>
+      <div class="section-tag">Bamser og nøkkelringer</div>
+      <h2 class="section-title">En maskot å ta med hjem</h2>
+      <p class="section-subtitle">La figuren deres bli en bamse eller en liten bamse på nøkkelring, som et minne fra besøket, kampen eller arrangementet. Begge lages etter figuren deres, fra 250 stk per design.</p>
       <div class="product-cards">
         <a class="product-card" href="maskotbamser/">
           <img src="maskotbamser.jpg" alt="Fire maskotbamser på et bord: tiger, blå hest, bjørn med rød hettegenser og elg med skjerf" width="1200" height="900" loading="lazy">
@@ -890,50 +916,12 @@
     </div>
   </section>
 
-  <section id="hvorfor" class="why-section">
-    <div class="section-inner">
-      <div class="section-tag">Hvorfor oss</div>
-      <h2 class="section-title">Kvalitet du kan se og kjenne</h2>
-      <p class="section-subtitle">Vi har ett eneste fokus: å lage de beste maskotene. Det gir resultater.</p>
-      <div class="why-grid">
-        <div class="why-card">
-          <div class="icon" aria-hidden="true">⭐</div>
-          <h3>Kun høy kvalitet</h3>
-          <p>Vi setter aldri kvalitet til side for å spare tid eller kostnader. Hvert produkt er noe vi er stolte av.</p>
-        </div>
-        <div class="why-card">
-          <div class="icon" aria-hidden="true">🎨</div>
-          <h3>100% skreddersydd</h3>
-          <p>Ingen maskoter er like. Alt vi lager er unikt designet for deg og din merkevare.</p>
-        </div>
-        <div class="why-card">
-          <div class="icon" aria-hidden="true">🤝</div>
-          <h3>Tett samarbeid</h3>
-          <p>Du er med hele veien. Vi jobber ikke bak lukkede dører - vi jobber sammen med deg.</p>
-        </div>
-        <div class="why-card">
-          <div class="icon" aria-hidden="true">🏆</div>
-          <h3>Erfarne spesialister</h3>
-          <p>Maskotproduksjon er vår spesialitet - ikke en av mange tjenester. Det merkes i resultatet.</p>
-        </div>
-        <div class="why-card">
-          <div class="icon" aria-hidden="true">🚀</div>
-          <h3>Rask levering</h3>
-          <p>Vi vet at deadlines er viktige. Vi holder det vi lover - og varsler deg tidlig hvis noe skjer.</p>
-        </div>
-        <div class="why-card">
-          <div class="icon" aria-hidden="true">💛</div>
-          <h3>Begeistrer og gleder</h3>
-          <p>En god maskot skaper øyeblikk folk husker. Det er det vi lever for å lage.</p>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <section class="testimonial-section">
+  <section class="testimonial-section" id="kundeomtale">
     <div class="section-inner">
       <div class="section-tag">Kundeomtale</div>
       <h2 class="section-title">Hva kundene sier</h2>
+      <p class="section-subtitle">Oslo universitetssykehus er blant kundene våre. Slik beskriver lederen for Barne- og ungdomsprogrammet samarbeidet om sykehusmaskoten Rasmus.</p>
       <div class="testimonial-card">
         <span class="testimonial-quote-mark" aria-hidden="true">"</span>
         <blockquote>
@@ -956,9 +944,8 @@
         <div class="contact-left-col">
           <div class="section-tag">Kontakt</div>
           <h2 class="section-title">Klar for din maskot?</h2>
-          <p class="section-subtitle">Be om et uforpliktende tilbud - vi skreddersyr et forslag basert på dine behov.</p>
+          <p class="section-subtitle">Fortell oss om figuren dere ønsker og hva den skal brukes til. Noen få setninger om ideen er nok til å starte. Har dere en logo eller skisse, kan dere legge den ved. Det er uforpliktende å spørre.</p>
           <div class="contact-info">
-            <p>Ta gjerne kontakt for en uforpliktende prat om hva slags maskot du ser for deg. Vi svarer raskt og hjelper deg gjerne med å finne den beste løsningen.</p>
             <div class="contact-detail">
               <span class="icon" aria-hidden="true">📞</span>
               <span>Telefon: <a href="tel:+4745352065">+47 45 35 20 65</a></span>
