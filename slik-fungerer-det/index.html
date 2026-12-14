@@ -7,6 +7,9 @@
   <title>Slik fungerer det - Maskotspesialisten</title>
   <meta name="description" content="Se prosessen bak en skreddersydd maskot - fra 3D-design til ferdig produkt. Maskotspesialisten holder deg oppdatert hele veien.">
   <link rel="canonical" href="https://maskotspesialisten.no/slik-fungerer-det">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -777,6 +780,20 @@
       padding: 0; margin: -1px; overflow: hidden;
       clip: rect(0,0,0,0); white-space: nowrap; border: 0;
     }
+    /* Innholdspakke desember 2026 */
+    .timeline-note { margin-top: 1rem; font-weight: 800; color: var(--brown); }
+    .timeline-images.grid-4 { grid-template-columns: repeat(4, 1fr); }
+    .timeline-images.grid-4 .timeline-img-wrap { aspect-ratio: 2 / 3; background: #242424; }
+    .faq-answer-inner a { color: var(--orange); font-weight: 800; text-decoration: none; }
+    .faq-answer-inner a:hover { text-decoration: underline; }
+    .contact-section .section-subtitle { margin-bottom: 1.6rem; }
+    @media (max-width: 900px) {
+      .timeline-images.grid-4 { grid-template-columns: repeat(2, 1fr); }
+      .timeline-images.grid-4 .timeline-img-wrap { aspect-ratio: auto; background: none; box-shadow: none; overflow: visible; border-radius: 0; }
+      .timeline-images.grid-4 .timeline-img-wrap img { height: auto; aspect-ratio: 2 / 3; border-radius: 12px; background: #242424; }
+      .timeline-images.grid-4 .timeline-img-wrap:hover img { transform: none; }
+      .timeline-images.grid-4 .img-caption { position: static; background: none; color: var(--brown-light); padding: 0.4rem 0 0; font-size: 0.75rem; line-height: 1.3; }
+    }
     /* Meny: seks punkter får ikke plass på én linje under ca. 1120 px */
     @media (min-width: 701px) and (max-width: 1120px) {
       .hamburger { display: block; }
@@ -840,7 +857,7 @@
     <div class="case-inner">
       <div class="case-intro">
         <h2>Fra 3D-design til virkelighet</h2>
-        <p>Se hvordan vi utviklet en musemaskot fra bunnen av - steg for steg, med kunden involvert hele veien.</p>
+        <p>Se hvordan en idé blir til en ferdig maskotdrakt. Som kunde ser dere først 3D-designet, og så følger dere arbeidet gjennom bilder fra produksjonen. Her viser vi de samme stegene: 3D-designet, skumhodet under arbeid og den ferdige drakten.</p>
       </div>
 
       <div class="timeline">
@@ -855,17 +872,18 @@
             <div class="timeline-images grid-3">
               <div class="timeline-img-wrap">
                 <img src="Skisse%201.png" alt="3D-design av musemaskot - forside">
-                <div class="img-caption">Forside</div>
+                <div class="img-caption">Tegningen forfra</div>
               </div>
               <div class="timeline-img-wrap">
                 <img src="Skisse%202.png" alt="3D-design av musemaskot - sidevisning">
-                <div class="img-caption">Sidevisning</div>
+                <div class="img-caption">Tegningen fra siden</div>
               </div>
               <div class="timeline-img-wrap">
                 <img src="Skisse%203.png" alt="3D-design av musemaskot - bakside">
-                <div class="img-caption">Bakside</div>
+                <div class="img-caption">Tegningen bakfra</div>
               </div>
             </div>
+            <p class="timeline-note">Dette er tegningen dere godkjenner før produksjonen starter.</p>
           </div>
         </div>
 
@@ -879,15 +897,15 @@
             <div class="timeline-images grid-3">
               <div class="timeline-img-wrap">
                 <img src="maskot%20hodet.png?v=5" alt="Maskothoder under produksjon på verksted">
-                <div class="img-caption">Hoder formes i skum</div>
+                <div class="img-caption">Hoder formes for hånd i skum</div>
               </div>
               <div class="timeline-img-wrap">
                 <img src="Halvveis%20i%20produksjon.jpeg" alt="Skumhode testet på person - sidevisning">
-                <div class="img-caption">Passform testes</div>
+                <div class="img-caption">Hodet prøves på en person, sett fra siden</div>
               </div>
               <div class="timeline-img-wrap">
                 <img src="Halvveis%20i%20produksjon2.jpeg" alt="Skumhode testet på person - forside">
-                <div class="img-caption">Godkjent av kunde</div>
+                <div class="img-caption">Hodet prøves på en person, sett forfra</div>
               </div>
             </div>
           </div>
@@ -899,15 +917,23 @@
           <div class="timeline-content">
             <div class="timeline-label">Steg 3 - Ferdig produkt</div>
             <h3>Klar til bruk!</h3>
-            <p>Den ferdige maskoten sys sammen med stoff av høy kvalitet, og leveres klar til bruk. Resultatet er en maskot som ser nøyaktig ut som 3D-designet - og som er komfortabel å ha på.</p>
-            <div class="timeline-images grid-2">
+            <p>Maskoten sys etter den godkjente tegningen og leveres klar til bruk. Sammenlign gjerne den ferdige drakten med tegningen fra steg 1.</p>
+            <div class="timeline-images grid-4">
+              <div class="timeline-img-wrap">
+                <img src="Skisse%201.png" alt="3D-tegning av musemaskot, forfra" loading="lazy">
+                <div class="img-caption">3D-tegning, forfra</div>
+              </div>
               <div class="timeline-img-wrap">
                 <img src="Ferdig%20maskot%20front.png" alt="Ferdig musemaskot - forside">
-                <div class="img-caption">Ferdig maskot - forside</div>
+                <div class="img-caption">Ferdig drakt, forfra</div>
+              </div>
+              <div class="timeline-img-wrap">
+                <img src="Skisse%202.png" alt="3D-tegning av musemaskot, fra siden" loading="lazy">
+                <div class="img-caption">3D-tegning, fra siden</div>
               </div>
               <div class="timeline-img-wrap">
                 <img src="Ferdig%20maskot.png" alt="Ferdig musemaskot - sidevisning">
-                <div class="img-caption">Ferdig maskot - side</div>
+                <div class="img-caption">Ferdig drakt, fra siden</div>
               </div>
             </div>
           </div>
@@ -938,11 +964,10 @@
           </button>
           <div class="faq-answer">
             <div class="faq-answer-inner">
-              Leveringstiden er vanligvis mellom 25 og 60 dager, avhengig av kompleksiteten i designet. Vi holder deg oppdatert hele veien, slik at du alltid vet hvor langt vi har kommet.
+              Vanligvis 25–60 dager, avhengig av designet. <a href="../maskotdrakter/">Mer om maskotdrakter →</a>
             </div>
           </div>
         </div>
-
         <div class="faq-item">
           <button class="faq-question" aria-expanded="false">
             Hva koster en skreddersydd maskot?
@@ -950,11 +975,10 @@
           </button>
           <div class="faq-answer">
             <div class="faq-answer-inner">
-              En skreddersydd maskotdrakt koster vanligvis mellom 37 000 og 55 000 kr eks. mva. Prisen avhenger av designets kompleksitet, materialer og størrelse. Ta kontakt med oss for et uforpliktende tilbud - vi tilpasser alltid løsningen til ditt budsjett.
+              Vanligvis 37 000–55 000 kr eks. mva. <a href="../maskotdrakter/#folger-med">Se hva som følger med →</a>
             </div>
           </div>
         </div>
-
         <div class="faq-item">
           <button class="faq-question" aria-expanded="false">
             Kan dere lage en maskot basert på logoen vår?
@@ -962,11 +986,10 @@
           </button>
           <div class="faq-answer">
             <div class="faq-answer-inner">
-              Ja, absolutt! Vi kan ta utgangspunkt i logoen din, en karakter, eller et helt nytt konsept. Send oss det du har, så lager vi et forslag du blir fornøyd med.
+              Ja. Vi kan ta utgangspunkt i logoen, en figur dere allerede har, eller lage noe helt nytt sammen med dere.
             </div>
           </div>
         </div>
-
         <div class="faq-item">
           <button class="faq-question" aria-expanded="false">
             Er maskotene komfortable å bruke?
@@ -974,7 +997,7 @@
           </button>
           <div class="faq-answer">
             <div class="faq-answer-inner">
-              Ja! Vi legger stor vekt på ventilasjon og bevegelighet. Maskotene våre er designet for å kunne brukes over lengre tid - enten det er på scenen, på banen eller ute blant folk.
+              Drakten leveres med vifte og innerdrakt.
             </div>
           </div>
         </div>
@@ -989,9 +1012,8 @@
         <div class="contact-left-col">
           <div class="section-tag">Kontakt</div>
           <h2 class="section-title">Klar for din maskot?</h2>
-          <p class="section-subtitle">Be om et uforpliktende tilbud - vi skreddersyr et forslag basert på dine behov.</p>
+          <p class="section-subtitle">Fortell oss om figuren dere ønsker og hva den skal brukes til. Noen få setninger om ideen er nok til å starte. Har dere en logo eller skisse, kan dere legge den ved. Det er uforpliktende å spørre.</p>
           <div class="contact-info">
-            <p>Ta gjerne kontakt for en uforpliktende prat om hva slags maskot du ser for deg. Vi svarer raskt og hjelper deg gjerne med å finne den beste løsningen.</p>
             <div class="contact-detail">
               <span class="icon" aria-hidden="true">📞</span>
               <span>Telefon: <a href="tel:+4745352065">+47 45 35 20 65</a></span>
