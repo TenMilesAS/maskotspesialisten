@@ -12,6 +12,9 @@
   <meta property="og:url" content="https://maskotspesialisten.no/maskotdrakter/">
   <meta property="og:locale" content="nb_NO">
   <link rel="canonical" href="https://maskotspesialisten.no/maskotdrakter/">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -874,6 +877,19 @@
     .testimonial-section .section-inner { max-width: 1100px; margin: 0 auto; }
     .plush-photo.portrait { max-width: 400px; margin: 0 auto; }
     .plush-photo.dark img { background: #222; }
+    /* Innholdspakke desember 2026 */
+    .page-hero-cta { display: flex; flex-direction: column; align-items: center; gap: 0.7rem; margin-top: 1.8rem; }
+    .hero-micro { color: var(--brown-light); font-size: 0.95rem; font-weight: 700; }
+    .hero-proof-link { color: var(--orange); font-weight: 800; text-decoration: none; }
+    .hero-proof-link:hover { text-decoration: underline; }
+    .plush-photo figcaption { margin-top: 0.7rem; text-align: center; color: var(--brown-muted); font-size: 0.9rem; }
+    .testimonial-section .section-subtitle { margin-bottom: 2.5rem; }
+    .contact-section .section-subtitle { margin-bottom: 1.6rem; }
+    #kundeomtale, #folger-med { scroll-margin-top: 80px; }
+    @media (max-width: 700px) {
+      .testimonial-author { flex-wrap: wrap; }
+      .testimonial-author > div { min-width: 0; flex: 1 1 100%; }
+    }
     /* Meny: seks punkter får ikke plass på én linje under ca. 1120 px */
     @media (min-width: 701px) and (max-width: 1120px) {
       .hamburger { display: block; }
@@ -983,10 +999,10 @@
         },
         {
           "@type": "Question",
-          "name": "Hva er inkludert?",
+          "name": "Hva følger med drakten?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Vifte og innerdrakt følger med. Viften gir luft til den som bærer drakten, og innerdrakten tar opp svette slik at maskoten holder seg fin over lengre tid."
+            "text": "Vifte og innerdrakt. Viften gir luft til den som bærer drakten, og innerdrakten tar opp svette."
           }
         },
         {
@@ -999,10 +1015,26 @@
         },
         {
           "@type": "Question",
-          "name": "Kan dere lage en maskot av logoen vår?",
+          "name": "Kan dere lage en maskot av logoen vår, eller av bare en idé?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ja. Vi kan ta utgangspunkt i logoen, en figur dere allerede har, eller lage et helt nytt konsept."
+            "text": "Ja. Vi kan ta utgangspunkt i logoen, en figur dere allerede har, eller lage noe helt nytt sammen med dere."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Får vi se maskoten før den lages?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Vi tegner maskotdrakten i 3D forfra, fra siden og bakfra, og starter ikke produksjonen før dere har godkjent tegningen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kan vi følge med mens den lages?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Vi sender bilder fra produksjonen, så dere kan gi innspill underveis."
           }
         },
         {
@@ -1010,7 +1042,7 @@
           "name": "Er drakten behagelig å ha på?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Vi legger vekt på ventilasjon og bevegelighet, slik at drakten kan brukes over lengre tid. Viften og innerdrakten er en del av dette."
+            "text": "Drakten leveres med vifte og innerdrakt."
           }
         },
         {
@@ -1069,29 +1101,12 @@
     <div class="page-hero-bg"></div>
     <div class="page-hero-inner">
       <div class="section-tag">Maskotdrakter</div>
-      <h1>Skreddersydde <span class="highlight">maskotdrakter</span></h1>
-      <p>Én maskot, laget fra bunnen etter logoen, figuren eller ideen deres. Til bedrifter, idrettslag, arrangementer og merkevarer.</p>
-    </div>
-  </section>
-
-  <section class="product-section">
-    <div class="section-inner">
-      <div class="plush-layout">
-        <figure class="plush-photo portrait">
-          <img src="../slik-fungerer-det/Ferdig%20maskot%20front.png" alt="Ferdig maskotdrakt: grå mus i blå snekkerbukse, sett forfra" width="1024" height="1536">
-        </figure>
-        <div class="plush-text">
-          <div class="section-tag">Dette får dere</div>
-          <h2 class="section-title">En maskot som er laget for å brukes</h2>
-          <p class="section-subtitle">Hver maskotdrakt tegnes og produseres for én kunde, og leveres klar til bruk.</p>
-          <ul class="plush-list">
-            <li><strong>Eget design.</strong> Vi tegner maskoten i 3D fra forsiden, siden og baksiden. Dere godkjenner designet før produksjonen starter.</li>
-            <li><strong>Vifte inkludert.</strong> Drakten har vifte som gir luft til den som bærer den.</li>
-            <li><strong>Innerdrakt inkludert.</strong> Innerdrakten tar opp svette, slik at maskoten holder seg fin over lengre tid.</li>
-            <li><strong>Justeringer underveis.</strong> Dere får bilder fra produksjonen og kan gi innspill før maskoten sendes.</li>
-          </ul>
-          <a href="#kontakt" class="btn-primary">Få tilbud på maskotdrakt</a>
-        </div>
+      <h1>Skreddersydd <span class="highlight">maskotdrakt</span> fra&nbsp;1&nbsp;stk</h1>
+      <p>En maskotdrakt som er deres egen. Vi tar utgangspunkt i logoen, figuren eller ideen deres og utvikler et design dere godkjenner før produksjonen starter. Vifte og innerdrakt følger med.</p>
+      <div class="page-hero-cta">
+        <a href="#kontakt" class="btn-primary">Få tilbud på maskotdrakt</a>
+        <span class="hero-micro">Uforpliktende. Designforslaget er gratis.</span>
+        <a href="#kundeomtale" class="hero-proof-link">Les omtalen fra Oslo universitetssykehus ↓</a>
       </div>
     </div>
   </section>
@@ -1105,47 +1120,29 @@
     </div>
   </section>
 
-  <section class="product-section">
+  <section class="product-section" id="folger-med">
     <div class="section-inner">
       <div class="plush-layout">
         <div class="plush-text">
-          <div class="section-tag">Prosessen</div>
-          <h2 class="section-title">Dere ser maskoten før den lages</h2>
-          <p class="section-subtitle">Først får dere et 3D-design å godkjenne. Deretter bygges hodet for hånd i skum, drakten sys, og maskoten prøves på en person før den sendes.</p>
-          <a href="../slik-fungerer-det/" class="related-link">Se hele prosessen med bilder →</a>
+          <div class="section-tag">Maskotdrakten</div>
+          <h2 class="section-title">Dette følger med</h2>
+          <p class="section-subtitle">Hver maskotdrakt tegnes og lages etter figuren deres. Dette er med:</p>
+          <ul class="plush-list">
+            <li>3D-design som dere godkjenner før produksjonen starter</li>
+            <li>Hode bygget for hånd i skum, og drakt sydd etter designet</li>
+            <li>Bilder fra produksjonen, så dere kan gi innspill underveis</li>
+            <li>Vifte som gir luft til den som bærer drakten</li>
+            <li>Innerdrakt som tar opp svette</li>
+          </ul>
+          <a href="../slik-fungerer-det/" class="related-link">Se hele prosessen i bilder →</a>
         </div>
-        <figure class="plush-photo small dark">
-          <img src="../slik-fungerer-det/Skisse%201.png" alt="3D-design av musemaskot i blå snekkerbukse, sett forfra" width="970" height="776" loading="lazy">
+        <figure class="plush-photo portrait">
+          <img src="../maskotdrakt-ferdig-forfra.jpg" alt="Ferdig maskotdrakt: grå mus i blå snekkerbukse, sett forfra" width="800" height="1200">
+          <figcaption>Ferdig maskotdrakt, sett forfra.</figcaption>
         </figure>
       </div>
     </div>
   </section>
-
-  <section class="testimonial-section">
-    <div class="section-inner">
-      <div class="section-tag">Kundeomtale</div>
-      <h2 class="section-title">Hva kundene sier</h2>
-      <div class="testimonial-card">
-        <span class="testimonial-quote-mark" aria-hidden="true">"</span>
-        <blockquote>
-          Maskotspesialisten har vært en god leverandør for vår kjære sykehusmaskot Rasmus! Den ble raskt levert og vi opplevde god dialog underveis i prosessen. Gode muligheter for justeringer underveis, vi fikk til og med en video av maskoten vår for å kunne gi innspill og gjorde justeringer uten tillegg i prisen! Prisene er også overkommelige. Vi kan varmt anbefale Maskotspesialisten og ser frem til videre samarbeid!
-        </blockquote>
-        <div class="testimonial-author">
-          <img class="testimonial-logo" src="../oslo%20universitetssykehus.png" alt="Oslo universitetssykehus logo">
-          <div>
-            <div class="testimonial-name">Unni Sverdrup-Thygeson</div>
-            <div class="testimonial-role">Leder av Barne- og ungdomsprogrammet, Oslo universitetssykehus</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <div class="cta-banner">
-    <h2>Klar for å se maskoten deres?</h2>
-    <p>Send oss logoen eller en skisse, så kommer vi tilbake med et forslag og et tilbud.</p>
-    <a href="#kontakt" class="btn-primary">Få et uforpliktende tilbud</a>
-  </div>
 
   <!-- FAQ -->
   <section class="faq-section">
@@ -1190,12 +1187,12 @@
         </div>
         <div class="faq-item">
           <button class="faq-question" aria-expanded="false">
-            Hva er inkludert?
+            Hva følger med drakten?
             <span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></span>
           </button>
           <div class="faq-answer">
             <div class="faq-answer-inner">
-              Vifte og innerdrakt følger med. Viften gir luft til den som bærer drakten, og innerdrakten tar opp svette slik at maskoten holder seg fin over lengre tid.
+              Vifte og innerdrakt. Viften gir luft til den som bærer drakten, og innerdrakten tar opp svette.
             </div>
           </div>
         </div>
@@ -1212,12 +1209,34 @@
         </div>
         <div class="faq-item">
           <button class="faq-question" aria-expanded="false">
-            Kan dere lage en maskot av logoen vår?
+            Kan dere lage en maskot av logoen vår, eller av bare en idé?
             <span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></span>
           </button>
           <div class="faq-answer">
             <div class="faq-answer-inner">
-              Ja. Vi kan ta utgangspunkt i logoen, en figur dere allerede har, eller lage et helt nytt konsept.
+              Ja. Vi kan ta utgangspunkt i logoen, en figur dere allerede har, eller lage noe helt nytt sammen med dere.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Får vi se maskoten før den lages?
+            <span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Ja. Vi tegner maskotdrakten i 3D forfra, fra siden og bakfra, og starter ikke produksjonen før dere har godkjent tegningen.
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Kan vi følge med mens den lages?
+            <span class="faq-icon"><svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg></span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Ja. Vi sender bilder fra produksjonen, så dere kan gi innspill underveis.
             </div>
           </div>
         </div>
@@ -1228,7 +1247,7 @@
           </button>
           <div class="faq-answer">
             <div class="faq-answer-inner">
-              Vi legger vekt på ventilasjon og bevegelighet, slik at drakten kan brukes over lengre tid. Viften og innerdrakten er en del av dette.
+              Drakten leveres med vifte og innerdrakt.
             </div>
           </div>
         </div>
@@ -1247,6 +1266,27 @@
     </div>
   </section>
 
+  <section class="testimonial-section" id="kundeomtale">
+    <div class="section-inner">
+      <div class="section-tag">Kundeomtale</div>
+      <h2 class="section-title">Hva kundene sier</h2>
+      <p class="section-subtitle">Oslo universitetssykehus er blant kundene våre. Slik beskriver lederen for Barne- og ungdomsprogrammet samarbeidet om sykehusmaskoten Rasmus.</p>
+      <div class="testimonial-card">
+        <span class="testimonial-quote-mark" aria-hidden="true">"</span>
+        <blockquote>
+          Maskotspesialisten har vært en god leverandør for vår kjære sykehusmaskot Rasmus! Den ble raskt levert og vi opplevde god dialog underveis i prosessen. Gode muligheter for justeringer underveis, vi fikk til og med en video av maskoten vår for å kunne gi innspill og gjorde justeringer uten tillegg i prisen! Prisene er også overkommelige. Vi kan varmt anbefale Maskotspesialisten og ser frem til videre samarbeid!
+        </blockquote>
+        <div class="testimonial-author">
+          <img class="testimonial-logo" src="../oslo%20universitetssykehus.png" alt="Oslo universitetssykehus logo">
+          <div>
+            <div class="testimonial-name">Unni Sverdrup-Thygeson</div>
+            <div class="testimonial-role">Leder av Barne- og ungdomsprogrammet, Oslo universitetssykehus</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
 
   <!-- Contact -->
   <section id="kontakt" class="contact-section">
@@ -1255,9 +1295,8 @@
         <div class="contact-left-col">
           <div class="section-tag">Kontakt</div>
           <h2 class="section-title">Få tilbud på maskotdrakt</h2>
-          <p class="section-subtitle">Be om et uforpliktende tilbud - vi skreddersyr et forslag basert på dine behov.</p>
+          <p class="section-subtitle">Fortell oss om figuren dere ønsker og hva den skal brukes til. Noen få setninger om ideen er nok til å starte. Har dere en logo eller skisse, kan dere legge den ved. Det er uforpliktende å spørre.</p>
           <div class="contact-info">
-            <p>Fortell oss hvem dere er og hva maskoten skal brukes til, så sender vi et uforpliktende tilbud.</p>
             <div class="contact-detail">
               <span class="icon" aria-hidden="true">📞</span>
               <span>Telefon: <a href="tel:+4745352065">+47 45 35 20 65</a></span>
@@ -1310,7 +1349,7 @@
                   <span class="file-text" id="fileText">Legg ved fil (JPG, PNG eller PDF)</span>
                 </label>
               </div>
-              <span class="file-hint">Maks 10 MB per fil. Du kan legge ved flere filer.</span>
+              <span class="file-hint">Logo eller skisse i JPG, PNG eller PDF, maks 10 MB per fil. Dere kan legge ved flere filer.</span>
             </div>
             <button type="submit" id="submitBtn">Send melding<span class="spinner"></span></button>
           </form>
