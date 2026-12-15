@@ -171,7 +171,7 @@ footer{border-top:1px solid #ffffff21}
 .product .more{color:white}
 .product img,.example img,.about img{aspect-ratio:1.22;object-fit:cover;object-position:65% center}
 .product img[src*="bamser"]{aspect-ratio:4/3}
-.example img[src*="kontor"],.about img{aspect-ratio:16/9}
+.example img[src*="kontor"],.about img{aspect-ratio:4/3}
 .product img[src*="nokkelring"]{aspect-ratio:1}
 .example:nth-of-type(odd)>img{order:1}
 .example+.example,.story section+section{border-top:1px solid #d9dfe3}
